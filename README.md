@@ -52,7 +52,22 @@ ping -c 4 google.com
 - Technical documentation
 
 ## Screenshots
-Lab screenshots will be added to this repository.
+
+### 1. Initial Connectivity Failure
+100% packet loss and "No route to host" error.
+
+![Connectivity Failure](IMG_1561.jpeg)
+
+### 2. Gateway Configuration
+Gateway configuration changes applied successfully.
+
+![Gateway Configuration](IMG_1560.jpeg)
+
+### 3. Successful Connectivity Test
+Internet connectivity and DNS resolution verified with 0% packet loss.
+
+![Successful Connectivity](IMG_1562.jpeg)
+
 
 ## Career Objective
 Aspiring SOC Analyst developing practical skills in cybersecurity, network security and security operations.
